@@ -4,7 +4,7 @@ import pyautogui
 import paho.mqtt.client as mqtt
 from mcpi.minecraft import Minecraft
 
-HOST = "192.168.219.117"
+HOST = "YOUR_MOBIUS_IP"
 PORT = 1883
 TOPIC = "/oneM2M/req/Mobius2/SAIDLab-Test/hand_gesture/json"
 
